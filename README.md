@@ -1,0 +1,2 @@
+# Nomizzz
+Open ai worker
